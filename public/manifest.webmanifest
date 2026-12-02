@@ -1,0 +1,16 @@
+{
+  "name": "swainOffice — Free Web-Based Office",
+  "short_name": "swainOffice",
+  "description": "Free web-based office suite for documents, spreadsheets, and presentations.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
